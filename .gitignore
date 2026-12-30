@@ -1,0 +1,15 @@
+# Local-only outputs and unredacted lab evidence
+private/
+raw-evidence/
+artifacts/
+exports/
+*.log
+*.evtx
+*.pfx
+*.p12
+*.pem
+*.key
+*.kdbx
+.env
+.env.*
+!.env.example
