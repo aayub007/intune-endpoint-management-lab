@@ -28,3 +28,9 @@ Confirm the active tenant's primary domain, organization identity, and licensing
 - Tenant country/region is Canada. The portal header may retain the previous display name until it refreshes.
 - No endpoint, additional user, group, or policy has been provisioned yet.
 - Screenshot withheld from the public repository because it contains administrator contact details and tenant identifiers.
+
+## Follow-up: Intune admin center
+- The Intune home page displays the updated lab organization name, Aayush IT Lab.
+- The account status is Active, and service health is Healthy.
+- The initial dashboard shows zero noncompliant devices, connector errors, configuration errors/conflicts, and client app installation failures. These are initial dashboard counts, not completed device tests.
+- Next check: tenant status, MDM authority, license availability, and trial entitlement.
