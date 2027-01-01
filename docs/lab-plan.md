@@ -1,6 +1,6 @@
 # Day 1 — Intune endpoint management lab
 
-**Status:** Initial lab-account sign-in verified; tenant isolation, licensing details and MDM authority pending. No endpoint provisioned yet.
+**Status:** Independent lab tenant, active Intune subscription and MDM authority verified; Entra premium entitlement and endpoint setup pending.
 
 ## Prerequisites
 - Separate personal test tenant, not a school or employer tenant.
@@ -12,7 +12,7 @@
 ## Milestones
 | ID | Task | Success evidence | Status |
 |---|---|---|---|
-| L01 | Create isolated test tenant and confirm licensing | Licensing/MDM authority verified (redacted) | In progress — [initial sign-in](../evidence/01-initial-tenant-sign-in.md) |
+| L01 | Create isolated test tenant and confirm licensing | Licensing/MDM authority verified (redacted) | Verified — [tenant status](../evidence/01-initial-tenant-sign-in.md) |
 | L02 | Create one test user and device pilot group | User has eligible license; group membership verified | Not started |
 | L03 | Configure Windows enrollment and enroll test VM | Windows join state and Intune device record match | Not started |
 | L04 | Apply device configuration profile to pilot group | Assignment and per-device status verified | Not started |
