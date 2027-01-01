@@ -1,7 +1,7 @@
 # Checkpoint 01 — Initial tenant sign-in
 
 **Date:** 2026-12-31 (Toronto time)  
-**Status:** Initial sign-in and lab tenant display-name update verified; licensing and enrollment configuration pending.
+**Status:** Initial tenant setup and Intune MDM authority verified; premium entitlement, trial expiration and endpoint enrollment pending.
 
 ## Observation
 - A newly created lab-domain account successfully accessed the Microsoft 365 admin center.
@@ -34,3 +34,15 @@ Confirm the active tenant's primary domain, organization identity, and licensing
 - The account status is Active, and service health is Healthy.
 - The initial dashboard shows zero noncompliant devices, connector errors, configuration errors/conflicts, and client app installation failures. These are initial dashboard counts, not completed device tests.
 - Next check: tenant status, MDM authority, license availability, and trial entitlement.
+
+## Follow-up: Intune tenant status — checkpoint verified
+| Field | Observed value |
+|---|---|
+| MDM authority | Microsoft Intune |
+| Account status | Active |
+| Tenant location | North America |
+| Total Intune licenses | 25 |
+| Licensed users | 1 |
+| Enrolled devices | 0 |
+
+The full tenant domain matched the newly created lab domain. This verifies initial tenant configuration and its Intune license pool; it does not verify Entra premium licensing or any enrolled endpoint. The original screenshot is not published because it contains the administrative identity and domain.
