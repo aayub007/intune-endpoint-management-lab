@@ -16,3 +16,9 @@ After correcting and saving the pilot MDM scope, the second `dsregcmd /status` c
 
 ## Manual enrollment follow-up
 The existing work connection initially lacked an Info button. Connecting the same pilot account prompted for an MDM server because discovery failed; the official `enrollment.manage.microsoft.com` hostname was supplied. Subsequent screenshots show a separate MDM connection using the lab employee account (its display label retains the original organization name), and a single Entra device record reporting Microsoft Intune as MDM and compliance Yes. Intune All devices still displayed zero endpoints at the time of capture. Management inventory/check-in and confirmation of the MDM connection's tenant are pending; no custom compliance policy has been tested. Next: inspect connection details, initiate sync, refresh management inventory.
+
+## Enrollment verified
+
+On December 31, 2026 (Eastern time), Windows reported a successful MDM sync at 11:43 PM. By 11:46 PM the lab tenant's Intune overview and All devices inventory showed one Windows device. The managed device record confirmed Intune management, the pilot employee as primary user, personal ownership, a QEMU virtual machine, and a recent 11:46 PM check-in. The portal reported Compliant, but no custom device compliance or configuration policy had yet been verified. The device-side MDM label retained the former organization name; the managed inventory and pilot account establish that the lab tenant can manage this endpoint. The observed inventory delay resolved after manual enrollment and sync; its precise backend cause is unverified.
+
+Next: verify corporate ownership classification, add the device to the pilot group, and test explicit compliance and configuration policies.
