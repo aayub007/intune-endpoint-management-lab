@@ -1,6 +1,6 @@
 # Microsoft Intune & Entra ID | Enterprise Endpoint Management Lab
 
-**Project status: In progress — initial admin sign-in verified; tenant isolation and entitlement checks pending.**
+**Project status: In progress — isolated lab tenant and active Intune MDM authority verified; endpoint deployment pending.**
 
 An independent home-lab project designed to simulate a small organization's Windows endpoint onboarding, centralized device administration, security compliance, and IT support workflow. The goal is to gain practical experience with technologies commonly used in desktop support and modern workplace administration.
 
@@ -31,11 +31,12 @@ flowchart LR
 
 ## Progress log
 
-- 2026-12-31: [Initial admin sign-in and Intune license observation](evidence/01-initial-tenant-sign-in.md). Tenant identity and MDM authority are pending validation.
+- 2026-12-31: [Independent tenant setup, active Intune MDM authority, and 25-license pool verified](evidence/01-initial-tenant-sign-in.md). Entra premium entitlement and trial expiration remain to be checked.
 
 ## Day-one implementation
 
-- [ ] Confirm trial/licensing and set up an isolated tenant.
+- [x] Set up isolated tenant and verify active Intune license pool and MDM authority.
+- [ ] Confirm trial expiration and Entra premium entitlement.
 - [ ] Create a pilot group and a licensed test user.
 - [ ] Prepare and snapshot a Windows 11 VM.
 - [ ] Join the endpoint to Entra ID and enroll in Intune.
