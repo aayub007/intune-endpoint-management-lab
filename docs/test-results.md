@@ -4,7 +4,7 @@ All results remain **Not tested** until a real test has been performed. Do not e
 
 | Test | Expected outcome | Actual outcome | Status | Redacted evidence |
 |---|---|---|---|---|
-| T01: Licensed user | Eligible Intune license assigned | Pending | Not tested | — |
+| T01: Licensed user | Eligible Intune license assigned | Test employee's Intune license saved; 23 of 25 licenses available | Pass | [Sanitized evidence](../evidence/02-test-user-provisioning.md) |
 | T02: Windows enrollment | Entra join and Intune management visible | Pending | Not tested | — |
 | T03: Configuration | Pilot profile reports successful application | Pending | Not tested | — |
 | T04: Compliance | Device is evaluated and shows a reasoned compliance state | Pending | Not tested | — |
