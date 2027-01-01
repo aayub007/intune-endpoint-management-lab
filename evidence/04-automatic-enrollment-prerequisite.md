@@ -10,3 +10,10 @@ Reference: [Microsoft automatic MDM enrollment prerequisites](https://learn.micr
 
 ## Follow-up — Premium trial activation
 The user activated the offered Microsoft Entra ID P2 trial and the automatic MDM enrollment configuration page subsequently loaded. The screenshot shows the current MDM scope as None, default Microsoft service URLs populated, and WIP scope as None. The previous premium-feature blocker is resolved at the portal level. Test-user P2 license assignment and the scoped configuration still require verification.
+
+## Pilot enrollment configuration
+- MDM user scope: Some; screenshot shows one selected group (intended target: `LAB-Intune-Users`; group name not visible in the screenshot).
+- Default Microsoft MDM URLs retained; disable MDM enrollment toggle set to No.
+- WIP scope: None.
+- Operator confirmed saving the configuration. Persisted settings and exact group membership selection have not yet been independently verified after saving.
+- Next: assign Entra ID P2 to the pilot employee, then enroll an isolated Windows test device.
