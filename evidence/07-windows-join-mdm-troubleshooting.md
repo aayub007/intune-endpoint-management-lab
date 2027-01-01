@@ -10,3 +10,6 @@ Reference: [Microsoft dsregcmd troubleshooting](https://learn.microsoft.com/entr
 
 ## Suspected root cause identified
 Operator clarified that the automatic MDM enrollment configuration had not been saved, superseding the earlier operator confirmation in checkpoint 04. Persisting the intended pilot scope and retesting enrollment are pending; resolution has not yet been demonstrated.
+
+## Retest — MDM discovery restored
+After correcting and saving the pilot MDM scope, the second `dsregcmd /status` capture confirms AzureAdJoined YES, EnterpriseJoined NO, DomainJoined NO, TpmProtected YES and DeviceAuthStatus SUCCESS. MdmUrl, MdmTouUrl and MdmComplianceUrl are now populated with the default Microsoft services. This resolves the missing MDM discovery metadata symptom and confirms a cloud-only Entra joined endpoint. Actual Intune management remains unverified until the portal shows the device managed by Intune and a check-in. Windows guest still has its generated hostname; planned lab rename pending.
