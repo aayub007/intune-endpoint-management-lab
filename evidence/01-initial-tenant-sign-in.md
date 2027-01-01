@@ -14,3 +14,10 @@ The original screenshot contains a full administrative sign-in identifier and un
 
 ## Next validation
 Confirm the active tenant's primary domain, organization identity, and licensing in the appropriate admin portals. Proceed with test user/group creation only after isolation is verified.
+
+## Follow-up: Entra portal inspection
+- The account reached the Entra dashboard with Global Administrator listed.
+- The displayed primary domain begins with the expected independently created lab-domain name; the dashboard lists one user, zero groups, zero devices, and zero apps.
+- Entra Connect is disabled. The displayed Entra plan is Free; premium entitlement is not confirmed. Automatic enrollment requires Entra P1/P2 or an eligible premium trial.
+- The organization display name still needs correction before proceeding. Verify the full primary domain and change only the independently created lab tenant's display name.
+- The raw screenshot is not published because it contains account and directory identifiers.
