@@ -26,3 +26,7 @@ Next: verify corporate ownership classification, add the device to the pilot gro
 ## Remote device actions verified
 
 The pilot endpoint was reclassified from Personal to Corporate. Intune management name was set to `LAB-WIN11-02`. Intune Device action status showed both the remote rename and restart as Complete; Windows System Information independently confirmed the new system name, UEFI mode and Secure Boot On. At capture the Intune device header still showed its prior hostname, so inventory name refresh remained pending. Corporate classification and remote management were verified on December 31, 2026. Custom policies are not yet deployed or verified.
+
+## Pilot device group verified
+
+On January 1, 2027, the `LAB-Windows-Devices` group showed one direct member, `LAB-WIN11-02`, of type Device. The renamed hostname was also visible in the group directory. The device group provides a narrowly scoped target for device-based policies, separate from the user group that controls pilot enrollment eligibility. No compliance or configuration policy has yet been verified as assigned or applied.
