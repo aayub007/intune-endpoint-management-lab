@@ -1,7 +1,7 @@
 # Checkpoint 01 — Initial tenant sign-in
 
 **Date:** 2026-12-31 (Toronto time)  
-**Status:** Initial sign-in verified; tenant isolation and enrollment configuration pending.
+**Status:** Initial sign-in and lab tenant display-name update verified; licensing and enrollment configuration pending.
 
 ## Observation
 - A newly created lab-domain account successfully accessed the Microsoft 365 admin center.
@@ -21,3 +21,10 @@ Confirm the active tenant's primary domain, organization identity, and licensing
 - Entra Connect is disabled. The displayed Entra plan is Free; premium entitlement is not confirmed. Automatic enrollment requires Entra P1/P2 or an eligible premium trial.
 - The organization display name still needs correction before proceeding. Verify the full primary domain and change only the independently created lab tenant's display name.
 - The raw screenshot is not published because it contains account and directory identifiers.
+
+## Follow-up: Tenant display name
+- The Entra tenant properties page showed the intended lab domain in the administrator context.
+- The display name was changed to Aayush IT Lab; the portal returned a successful tenant-properties update notification.
+- Tenant country/region is Canada. The portal header may retain the previous display name until it refreshes.
+- No endpoint, additional user, group, or policy has been provisioned yet.
+- Screenshot withheld from the public repository because it contains administrator contact details and tenant identifiers.
