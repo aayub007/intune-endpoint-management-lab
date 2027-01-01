@@ -33,11 +33,13 @@ flowchart LR
 
 - 2026-12-31: [Independent tenant setup, active Intune MDM authority, and 25-license pool verified](evidence/01-initial-tenant-sign-in.md). Entra premium entitlement and trial expiration remain to be checked.
 
+- 2026-12-31: [Test-user provisioning and Intune license assignment](evidence/02-test-user-provisioning.md); [pilot security groups created and verified](evidence/03-security-groups.md).
+
 ## Day-one implementation
 
 - [x] Set up isolated tenant and verify active Intune license pool and MDM authority.
 - [ ] Confirm trial expiration and Entra premium entitlement.
-- [ ] Create a pilot group and a licensed test user.
+- [x] Create pilot user and Windows device groups, license the test user, and verify user membership.
 - [ ] Prepare and snapshot a Windows 11 VM.
 - [ ] Join the endpoint to Entra ID and enroll in Intune.
 - [ ] Configure and verify a Windows configuration profile.
