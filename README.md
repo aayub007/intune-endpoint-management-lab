@@ -1,6 +1,6 @@
 # Microsoft Intune & Entra ID | Enterprise Endpoint Management Lab
 
-**Project status: In progress — documentation scaffold created; deployment and validation pending.**
+**Project status: In progress — initial admin sign-in verified; tenant isolation and entitlement checks pending.**
 
 An independent home-lab project designed to simulate a small organization's Windows endpoint onboarding, centralized device administration, security compliance, and IT support workflow. The goal is to gain practical experience with technologies commonly used in desktop support and modern workplace administration.
 
@@ -28,6 +28,10 @@ flowchart LR
     C -->|Status and inventory| B
     D[Proxmox VE] -->|Hosts| C
 ```
+
+## Progress log
+
+- 2026-12-31: [Initial admin sign-in and Intune license observation](evidence/01-initial-tenant-sign-in.md). Tenant identity and MDM authority are pending validation.
 
 ## Day-one implementation
 
