@@ -22,3 +22,7 @@ The existing work connection initially lacked an Info button. Connecting the sam
 On December 31, 2026 (Eastern time), Windows reported a successful MDM sync at 11:43 PM. By 11:46 PM the lab tenant's Intune overview and All devices inventory showed one Windows device. The managed device record confirmed Intune management, the pilot employee as primary user, personal ownership, a QEMU virtual machine, and a recent 11:46 PM check-in. The portal reported Compliant, but no custom device compliance or configuration policy had yet been verified. The device-side MDM label retained the former organization name; the managed inventory and pilot account establish that the lab tenant can manage this endpoint. The observed inventory delay resolved after manual enrollment and sync; its precise backend cause is unverified.
 
 Next: verify corporate ownership classification, add the device to the pilot group, and test explicit compliance and configuration policies.
+
+## Remote device actions verified
+
+The pilot endpoint was reclassified from Personal to Corporate. Intune management name was set to `LAB-WIN11-02`. Intune Device action status showed both the remote rename and restart as Complete; Windows System Information independently confirmed the new system name, UEFI mode and Secure Boot On. At capture the Intune device header still showed its prior hostname, so inventory name refresh remained pending. Corporate classification and remote management were verified on December 31, 2026. Custom policies are not yet deployed or verified.
