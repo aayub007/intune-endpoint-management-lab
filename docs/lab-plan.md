@@ -13,7 +13,7 @@
 | ID | Task | Success evidence | Status |
 |---|---|---|---|
 | L01 | Create isolated test tenant and confirm licensing | Licensing/MDM authority verified (redacted) | Verified — [tenant status](../evidence/01-initial-tenant-sign-in.md) |
-| L02 | Create one test user and device pilot group | User has eligible license; group membership verified | Not started |
+| L02 | Create one test user and device pilot group | User has eligible license; group membership verified | Verified — [user](../evidence/02-test-user-provisioning.md), [groups](../evidence/03-security-groups.md) |
 | L03 | Configure Windows enrollment and enroll test VM | Windows join state and Intune device record match | Not started |
 | L04 | Apply device configuration profile to pilot group | Assignment and per-device status verified | Not started |
 | L05 | Create and assign Windows compliance policy | Device evaluated; reason for any noncompliance documented | Not started |
